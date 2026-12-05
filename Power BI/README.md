@@ -7,7 +7,11 @@ Interactive dashboard for Ride Sharing Analytics.
 - dashboard.png - dashboard preview
 
 ## Dashboard Preview
-![Dashboard](Dashboard%20Screenshots/dashboard.png)
+![Dashboard 1](Dashboard%20Screenshots/Screenshot%202026-12-05%20142043.png)
+
+![Dashboard 2](Dashboard%20Screenshots/Screenshot%202026-12-05%20142103.png)
+
+![Dashboard 3](Dashboard%20Screenshots/Screenshot%202026-12-05%20142117.png)
 
 ## What it shows
 - Total rides and revenue
